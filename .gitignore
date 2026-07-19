@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.DS_Store
+.claude/
+
+# scratch assets used while testing this effect, not part of the project
+public/_unused/

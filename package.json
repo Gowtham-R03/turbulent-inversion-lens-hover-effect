@@ -1,0 +1,17 @@
+{
+  "name": "turbulent-inversion-lens-hover-effect",
+  "version": "1.0.0",
+  "description": "A WebGL hover effect that reveals a second image through a turbulent, jagged circular lens that follows the cursor.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "three": "^0.175.0",
+    "vite": "^6.2.5"
+  }
+}
